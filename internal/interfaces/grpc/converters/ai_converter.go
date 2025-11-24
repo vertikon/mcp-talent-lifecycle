@@ -1,8 +1,8 @@
 package converters
 
 import (
-	aiv1 "github.com/vertikon/mcp-hulk/api/generated/go/ai/v1"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
+	aiv1 "github.com/vertikon/mcp-talent-lifecycle/api/generated/go/ai/v1"
+	"github.com/vertikon/mcp-talent-lifecycle/internal/application/dtos"
 )
 
 // ToProtoChatRequest converts DTO to protobuf request
